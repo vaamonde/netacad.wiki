@@ -7,7 +7,6 @@ Aberta a todos que querem aprender sobre cibersegurança a 1ª fase do programa 
 
 Ao final desta etapa, os alunos que concluírem o curso serão convidados a participar de um processo seletivo onde os melhores alunos avançam para a fase profissionalizante do programa.
 
-
 ## 2ª Etapa
 Programa de capacitação profissionalizante
 
@@ -20,6 +19,10 @@ Os melhores estudantes selecionados da 1ª fase poderão escolher entre 2 opçõ
 Esse é um compromisso do NetAcad e seus parceiros educacionais, de capacitar os estudantes com o que há de mais atual em Cibersegurança, gerando uma força de trabalho com alta qualificação e alinhamento com certificações internacionais da indústria.
 
 ## 3ª Etapa
+Linha do Tempo da Maratona Cisco
+![[alt](https://github.com/vaamonde/netacad/blob/main/img/cisco.png)]
+
+## 4ª Etapa
 Links para inscrição do SENAC Lapa Tito
 
 Cursos EMED SENAC (Todas as Unidades) Link: https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=pt-BR&instance_id=e1ddeb45-c7d0-4249-a609-d89be4b7acdc
