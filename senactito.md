@@ -18,3 +18,9 @@ Os melhores estudantes selecionados da 1ª fase poderão escolher entre 2 opçõ
 - **Trilha 2 (nível associado):** Formação em Hacker Ético e seletiva para uma competição internacional online, no formato CTF (Capture the Flag). 
 
 Esse é um compromisso do NetAcad e seus parceiros educacionais, de capacitar os estudantes com o que há de mais atual em Cibersegurança, gerando uma força de trabalho com alta qualificação e alinhamento com certificações internacionais da indústria.
+
+## 3ª Etapa
+Links para inscrição do SENAC Lapa Tito
+
+Cursos EMED SENAC (Todas as Unidades) Link: https://www.netacad.com/courses/introduction-to-cybersecurity?courseLang=pt-BR&instance_id=e1ddeb45-c7d0-4249-a609-d89be4b7acdc
+
