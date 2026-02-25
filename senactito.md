@@ -1,4 +1,5 @@
-# 12ª Maratona CiberEducação Cisco Brasil ‐ Inscrições Abertas
+# 12ª Maratona CiberEducação Cisco Brasil 2026 ‐ Inscrições Abertas
+![Cisco](https://github.com/vaamonde/netacad/blob/main/img/folder.png)
 
 ## 1ª Etapa
 Maratona CiberEducação
