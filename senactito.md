@@ -20,7 +20,7 @@ Esse é um compromisso do NetAcad e seus parceiros educacionais, de capacitar os
 
 ## 3ª Etapa
 Linha do Tempo da Maratona Cisco
-![[alt](https://github.com/vaamonde/netacad/blob/main/img/cisco.png)]
+![[Cisco](img/cisco.png)
 
 ## 4ª Etapa
 Links para inscrição do SENAC Lapa Tito
