@@ -1,4 +1,4 @@
-# 12ª Maratona CiberEducação Cisco Brasil 2026 ‐ Inscrições Abertas
+# 12ª Maratona CiberEducação Cisco Brasil 2026 ‐ Inscrições Abertas até: 08/03/2026
 ![Cisco](https://github.com/vaamonde/netacad/blob/main/img/folder.png)
 
 ## 1ª Etapa
