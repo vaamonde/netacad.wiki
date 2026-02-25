@@ -2,9 +2,9 @@
 ![Cisco](https://github.com/vaamonde/netacad/blob/main/img/folder.png)
 
 ## 1ª Etapa
-Maratona CiberEducação
+**Maratona CiberEducação SENAC Lapa Tito 2026**
 
-Aberta a todos que querem aprender sobre cibersegurança a 1ª fase do programa é de autoaprendizado onde você pode seguir no seu ritmo em uma Maratona de 3 semanas com o curso “Introdução à Cibersegurança” (6h).
+Aberta a todos que querem aprender sobre **Cibersegurança** a 1ª fase do programa é de **Autoaprendizado** onde você pode seguir no seu ritmo em uma __`Maratona de 3 Semanas`__ com o curso **“Introdução à Cibersegurança” (6h).**
 
 Ao final desta etapa, os alunos que concluírem o curso serão convidados a participar de um processo seletivo onde os melhores alunos avançam para a fase profissionalizante do programa.
 
