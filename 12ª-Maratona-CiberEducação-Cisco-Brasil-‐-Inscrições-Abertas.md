@@ -1,0 +1,18 @@
+# 1ª Etapa
+Maratona CiberEducação
+
+Aberta a todos que querem aprender sobre cibersegurança a 1ª fase do programa é de autoaprendizado onde você pode seguir no seu ritmo em uma Maratona de 3 semanas com o curso “Introdução à Cibersegurança” (6h).
+
+Ao final desta etapa, os alunos que concluírem o curso serão convidados a participar de um processo seletivo onde os melhores alunos avançam para a fase profissionalizante do programa.
+
+
+# 2ª Etapa
+Programa de capacitação profissionalizante
+
+Os melhores estudantes selecionados da 1ª fase poderão escolher entre 2 opções de formação profissional oferecidas em conjunto com nossos parceiros educacionais:
+
+- **Trilha 1 (nível entrada):** Formação CCST (Fundamentos de Redes + Fundamentos de Cibersegurança).
+
+- **Trilha 2 (nível associado):** Formação em Hacker Ético e seletiva para uma competição internacional online, no formato CTF (Capture the Flag). 
+
+Esse é um compromisso do NetAcad e seus parceiros educacionais, de capacitar os estudantes com o que há de mais atual em Cibersegurança, gerando uma força de trabalho com alta qualificação e alinhamento com certificações internacionais da indústria.
